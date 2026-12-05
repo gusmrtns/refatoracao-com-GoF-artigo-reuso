@@ -1,0 +1,930 @@
+﻿Comandos: mvn clean test; mvn -Dtest=FileWriterWithEncodingTest test
+JDK: Eclipse Adoptium OpenJDK 21.0.13.1
+
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< commons-io:commons-io >------------------------
+[INFO] Building Apache Commons IO 2.23.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.pom
+Progress (1): 797 B
+Progress (1): 848 B
+Progress (1): 2.3 kB
+Progress (1): 5.1 kB
+Progress (1): 5.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.pom (5.7 kB at 11 kB/s)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ commons-io ---
+[INFO] Deleting D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\target
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (enforce-maven-version) @ commons-io ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (enforce-java-version) @ commons-io ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- apache-rat:0.18:check (rat-check) @ commons-io ---
+[INFO] No issues found.
+[INFO] 
+[INFO] --- artifact:3.7.0:check-buildplan (check-buildplan) @ commons-io ---
+[INFO] No known issue in 20 plugins
+[INFO] 
+[INFO] --- build-helper:3.6.2:parse-version (parse-version) @ commons-io ---
+[INFO] 
+[INFO] --- antrun:3.2.0:run (javadoc.resources) @ commons-io ---
+[INFO] Executing tasks
+[INFO]      [copy] Copying 2 files to D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\target\apidocs\META-INF
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- remote-resources:3.3.0:process (process-resource-bundles) @ commons-io ---
+[INFO] Skipping remote resources execution.
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ commons-io ---
+[INFO] skip non existing resourceDirectory D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\src\main\resources
+[INFO] Copying 2 resources from . to target\classes\META-INF
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ commons-io ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 277 source files with javac [debug release 8] to target\classes
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/main/java/org/apache/commons/io/input/ChecksumInputStream.java: Some input files use or override a deprecated API.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/main/java/org/apache/commons/io/input/ChecksumInputStream.java: Recompile with -Xlint:deprecation for details.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/main/java/org/apache/commons/io/IOExceptionList.java: Some input files use unchecked or unsafe operations.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/main/java/org/apache/commons/io/IOExceptionList.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (bundle-manifest) @ commons-io ---
+[INFO] No MANIFEST.MF file found, generating manifest.
+[INFO] Writing manifest: D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\target\osgi\MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ commons-io ---
+[INFO] Copying 68 resources from src\test\resources to target\test-classes
+[INFO] Copying 2 resources from . to target\test-classes\META-INF
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ commons-io ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 314 source files with javac [debug release 8] to target\test-classes
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/test/java/org/apache/commons/io/input/MessageDigestCalculatingInputStreamTest.java: Some input files use or override a deprecated API.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/test/java/org/apache/commons/io/input/MessageDigestCalculatingInputStreamTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/test/java/org/apache/commons/io/comparator/CompositeFileComparatorTest.java: D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\src\test\java\org\apache\commons\io\comparator\CompositeFileComparatorTest.java uses unchecked or unsafe operations.
+[INFO] /D:/estudos/2026.2/trabalho_final_reuso/artigo/codigos/commons-io-refactor/src/test/java/org/apache/commons/io/comparator/CompositeFileComparatorTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- jacoco:0.8.16:prepare-agent (prepare-agent) @ commons-io ---
+[INFO] argLine set to -javaagent:C:\\Users\\gusta\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.16\\org.jacoco.agent-0.8.16-runtime.jar=destfile=D:\\estudos\\2026.2\\trabalho_final_reuso\\artigo\\codigos\\commons-io-refactor\\target\\jacoco.exec,exclclassloader=jdk.internal.loader.ClassLoaders$PlatformClassLoader -XX:+EnableDynamicAgentLoading
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ commons-io ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.io.BuffersTest
+[INFO] Tests run: 130, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.622 s -- in org.apache.commons.io.BuffersTest
+[INFO] Running org.apache.commons.io.build.AbstractStreamBuilderTest
+[INFO] Tests run: 35, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.595 s -- in org.apache.commons.io.build.AbstractStreamBuilderTest
+[INFO] Running org.apache.commons.io.build.AbstractSupplierTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in org.apache.commons.io.build.AbstractSupplierTest
+[INFO] Running org.apache.commons.io.build.ByteArrayOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.668 s -- in org.apache.commons.io.build.ByteArrayOriginTest
+[INFO] Running org.apache.commons.io.build.ChannelOriginTest
+mvn : OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath 
+has been appended
+No linha:2 caractere:529
++ ... al_reuso\artigo\artefatos\C1' | Out-Null; mvn clean test 2>&1 | Tee-O ...
++                                               ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenJDK 64-Bit ...s been appended:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.815 s -- in org.apache.commons.io.build.ChannelOriginTest
+[INFO] Running org.apache.commons.io.build.CharSequenceOriginTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.970 s -- in org.apache.commons.io.build.CharSequenceOriginTest
+[INFO] Running org.apache.commons.io.build.FileOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.644 s -- in org.apache.commons.io.build.FileOriginTest
+[INFO] Running org.apache.commons.io.build.InputStreamOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.616 s -- in org.apache.commons.io.build.InputStreamOriginTest
+[INFO] Running org.apache.commons.io.build.IORandomAccessFileOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.835 s -- in org.apache.commons.io.build.IORandomAccessFileOriginTest
+[INFO] Running org.apache.commons.io.build.OutputStreamOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.500 s -- in org.apache.commons.io.build.OutputStreamOriginTest
+[INFO] Running org.apache.commons.io.build.PathOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.932 s -- in org.apache.commons.io.build.PathOriginTest
+[INFO] Running org.apache.commons.io.build.RandomAccessFileOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.701 s -- in org.apache.commons.io.build.RandomAccessFileOriginTest
+[INFO] Running org.apache.commons.io.build.ReaderOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.693 s -- in org.apache.commons.io.build.ReaderOriginTest
+[INFO] Running org.apache.commons.io.build.URIOriginTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.130 s -- in org.apache.commons.io.build.URIOriginTest
+[INFO] Running org.apache.commons.io.build.WriterStreamOriginTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.615 s -- in org.apache.commons.io.build.WriterStreamOriginTest
+[INFO] Running org.apache.commons.io.ByteBuffersTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.160 s -- in org.apache.commons.io.ByteBuffersTest
+[INFO] Running org.apache.commons.io.ByteOrderMarkTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.230 s -- in org.apache.commons.io.ByteOrderMarkTest
+[INFO] Running org.apache.commons.io.ByteOrderParserTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.151 s -- in org.apache.commons.io.ByteOrderParserTest
+[INFO] Running org.apache.commons.io.channels.ByteArraySeekableByteChannelCompressTest
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.512 s -- in org.apache.commons.io.channels.ByteArraySeekableByteChannelCompressTest
+[INFO] Running org.apache.commons.io.channels.ByteArraySeekableByteChannelTest
+[INFO] Tests run: 66, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.005 s -- in org.apache.commons.io.channels.ByteArraySeekableByteChannelTest
+[INFO] Running org.apache.commons.io.channels.CloseShieldChannelFilterByteChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.088 s -- in org.apache.commons.io.channels.CloseShieldChannelFilterByteChannelTest
+[INFO] Running org.apache.commons.io.channels.CloseShieldChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 78, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.049 s -- in org.apache.commons.io.channels.CloseShieldChannelTest
+[INFO] Running org.apache.commons.io.channels.FileChannelsTest
+[INFO] Tests run: 153, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.68 s -- in org.apache.commons.io.channels.FileChannelsTest
+[INFO] Running org.apache.commons.io.channels.FileSeekableByteChannelTest
+[INFO] Tests run: 42, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.789 s -- in org.apache.commons.io.channels.FileSeekableByteChannelTest
+[INFO] Running org.apache.commons.io.channels.FilterByteChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.891 s -- in org.apache.commons.io.channels.FilterByteChannelTest
+[INFO] Running org.apache.commons.io.channels.FilterChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.300 s -- in org.apache.commons.io.channels.FilterChannelTest
+[INFO] Running org.apache.commons.io.channels.FilterFileChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.575 s -- in org.apache.commons.io.channels.FilterFileChannelTest
+[INFO] Running org.apache.commons.io.channels.FilterReadableByteChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.051 s -- in org.apache.commons.io.channels.FilterReadableByteChannelTest
+[INFO] Running org.apache.commons.io.channels.FilterSeekableByteChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.491 s -- in org.apache.commons.io.channels.FilterSeekableByteChannelTest
+[INFO] Running org.apache.commons.io.channels.FilterWritableByteChannelTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.076 s -- in org.apache.commons.io.channels.FilterWritableByteChannelTest
+[INFO] Running org.apache.commons.io.charset.CharsetDecodersTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.140 s -- in org.apache.commons.io.charset.CharsetDecodersTest
+[INFO] Running org.apache.commons.io.charset.CharsetEncodersTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in org.apache.commons.io.charset.CharsetEncodersTest
+[INFO] Running org.apache.commons.io.CharsetsTest
+[WARNING] Tests run: 974, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 2.005 s -- in org.apache.commons.io.CharsetsTest
+[INFO] Running org.apache.commons.io.comparator.CompositeFileComparatorTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.502 s -- in org.apache.commons.io.comparator.CompositeFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.DefaultFileComparatorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.248 s -- in org.apache.commons.io.comparator.DefaultFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.DirectoryFileComparatorTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.400 s -- in org.apache.commons.io.comparator.DirectoryFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.ExtensionFileComparatorTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.346 s -- in org.apache.commons.io.comparator.ExtensionFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.LastModifiedFileComparatorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.675 s -- in org.apache.commons.io.comparator.LastModifiedFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.NameFileComparatorTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.220 s -- in org.apache.commons.io.comparator.NameFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.PathFileComparatorTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.240 s -- in org.apache.commons.io.comparator.PathFileComparatorTest
+[INFO] Running org.apache.commons.io.comparator.SizeFileComparatorTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.323 s -- in org.apache.commons.io.comparator.SizeFileComparatorTest
+[INFO] Running org.apache.commons.io.CopyUtilsTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.184 s -- in org.apache.commons.io.CopyUtilsTest
+[INFO] Running org.apache.commons.io.DeleteDirectoryTest
+[WARNING] Tests run: 4, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 0.045 s -- in org.apache.commons.io.DeleteDirectoryTest
+[INFO] Running org.apache.commons.io.DemuxInputStreamTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.486 s -- in org.apache.commons.io.DemuxInputStreamTest
+[INFO] Running org.apache.commons.io.DirectoryWalkerTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.368 s -- in org.apache.commons.io.DirectoryWalkerTest
+[INFO] Running org.apache.commons.io.EndianUtilsTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.228 s -- in org.apache.commons.io.EndianUtilsTest
+[INFO] Running org.apache.commons.io.file.AccumulatorPathVisitorTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.044 s -- in org.apache.commons.io.file.AccumulatorPathVisitorTest
+[INFO] Running org.apache.commons.io.file.attribute.FileTimesTest
+[INFO] Tests run: 248, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.203 s -- in org.apache.commons.io.file.attribute.FileTimesTest
+[INFO] Running org.apache.commons.io.file.CleaningPathVisitorTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.678 s -- in org.apache.commons.io.file.CleaningPathVisitorTest
+[INFO] Running org.apache.commons.io.file.CopyDirectoryVisitorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.732 s -- in org.apache.commons.io.file.CopyDirectoryVisitorTest
+[INFO] Running org.apache.commons.io.file.CountersEqualsAndHashCodeTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.262 s -- in org.apache.commons.io.file.CountersEqualsAndHashCodeTest
+[INFO] Running org.apache.commons.io.file.CountersTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.343 s -- in org.apache.commons.io.file.CountersTest
+[INFO] Running org.apache.commons.io.file.CountingPathVisitorTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.602 s -- in org.apache.commons.io.file.CountingPathVisitorTest
+[INFO] Running org.apache.commons.io.file.DeletingPathVisitorTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[WARNING] Tests run: 39, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 2.713 s -- in org.apache.commons.io.file.DeletingPathVisitorTest
+[INFO] Running org.apache.commons.io.file.DirectoryStreamFilterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.215 s -- in org.apache.commons.io.file.DirectoryStreamFilterTest
+[INFO] Running org.apache.commons.io.file.FilesUncheckTest
+[WARNING] Tests run: 57, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.829 s -- in org.apache.commons.io.file.FilesUncheckTest
+[INFO] Running org.apache.commons.io.file.PathUtilsCleanDirectoryTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.449 s -- in org.apache.commons.io.file.PathUtilsCleanDirectoryTest
+[INFO] Running org.apache.commons.io.file.PathUtilsContentEqualsTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.471 s -- in org.apache.commons.io.file.PathUtilsContentEqualsTest
+[INFO] Running org.apache.commons.io.file.PathUtilsCopyTest
+[ERROR] Tests run: 32, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 1.083 s <<< FAILURE! -- in org.apache.commons.io.file.PathUtilsCopyTest
+[ERROR] org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryTargetInsideSourceWithCopyOptions -- Time elapsed: 0.027 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-3748297771090823070\PathUtilsCopyTest\source\link -> C:\Users\gusta\AppData\Local\Temp\junit-3748297771090823070\PathUtilsCopyTest\source\dest\link: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.copy(CopyDirectoryVisitor.java:90)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:175)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:37)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2799)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2870)
+	at org.apache.commons.io.file.PathUtils.visitFileTree(PathUtils.java:1997)
+	at org.apache.commons.io.file.PathUtils.copyDirectory(PathUtils.java:446)
+	at org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryTargetInsideSourceWithCopyOptions(PathUtilsCopyTest.java:322)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryPreservesSymlinks(Path) -- Time elapsed: 0.025 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-8230885889525241709\source\dir\link-to-file -> C:\Users\gusta\AppData\Local\Temp\junit-8230885889525241709\target\dir\link-to-file: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.copy(CopyDirectoryVisitor.java:90)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:175)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:37)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2799)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2870)
+	at org.apache.commons.io.file.PathUtils.visitFileTree(PathUtils.java:1997)
+	at org.apache.commons.io.file.PathUtils.copyDirectory(PathUtils.java:446)
+	at org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryPreservesSymlinks(PathUtilsCopyTest.java:236)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryWithNoFollowLinksPreservesAbsoluteSymbolicLinkToFile -- Time elapsed: 0.017 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-8228754926996966000\PathUtilsCopyTest\source\dir\symlink -> C:\Users\gusta\AppData\Local\Temp\junit-8228754926996966000\PathUtilsCopyTest\target\dir\symlink: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.copy(CopyDirectoryVisitor.java:90)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:175)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:37)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2799)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2870)
+	at org.apache.commons.io.file.PathUtils.visitFileTree(PathUtils.java:1997)
+	at org.apache.commons.io.file.PathUtils.copyDirectory(PathUtils.java:446)
+	at org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryWithNoFollowLinksPreservesAbsoluteSymbolicLinkToFile(PathUtilsCopyTest.java:470)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryWithNoFollowLinksPreservesRelativeSymbolicLinkToFile -- Time elapsed: 0.011 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-9592754445108166562\PathUtilsCopyTest\source\dir\symlink -> C:\Users\gusta\AppData\Local\Temp\junit-9592754445108166562\PathUtilsCopyTest\target\dir\symlink: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.copy(CopyDirectoryVisitor.java:90)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:175)
+	at org.apache.commons.io.file.CopyDirectoryVisitor.visitFile(CopyDirectoryVisitor.java:37)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2799)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2870)
+	at org.apache.commons.io.file.PathUtils.visitFileTree(PathUtils.java:1997)
+	at org.apache.commons.io.file.PathUtils.copyDirectory(PathUtils.java:446)
+	at org.apache.commons.io.file.PathUtilsCopyTest.testCopyDirectoryWithNoFollowLinksPreservesRelativeSymbolicLinkToFile(PathUtilsCopyTest.java:574)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] Running org.apache.commons.io.file.PathUtilsCountingTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.339 s -- in org.apache.commons.io.file.PathUtilsCountingTest
+[INFO] Running org.apache.commons.io.file.PathUtilsDeleteDirectoryTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.395 s -- in org.apache.commons.io.file.PathUtilsDeleteDirectoryTest
+[INFO] Running org.apache.commons.io.file.PathUtilsDeleteFileTest
+[WARNING] Tests run: 7, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.393 s -- in org.apache.commons.io.file.PathUtilsDeleteFileTest
+[INFO] Running org.apache.commons.io.file.PathUtilsDeleteTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.503 s -- in org.apache.commons.io.file.PathUtilsDeleteTest
+[INFO] Running org.apache.commons.io.file.PathUtilsIsEmptyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.414 s -- in org.apache.commons.io.file.PathUtilsIsEmptyTest
+[INFO] Running org.apache.commons.io.file.PathUtilsTest
+[WARNING] Tests run: 51, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 1.170 s -- in org.apache.commons.io.file.PathUtilsTest
+[INFO] Running org.apache.commons.io.file.PathUtilsVisitorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.433 s -- in org.apache.commons.io.file.PathUtilsVisitorTest
+[INFO] Running org.apache.commons.io.file.ReadOnlyDeletionTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[WARNING] Tests run: 14, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 3.101 s -- in org.apache.commons.io.file.ReadOnlyDeletionTest
+[INFO] Running org.apache.commons.io.file.spi.FileSystemProvidersTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.151 s -- in org.apache.commons.io.file.spi.FileSystemProvidersTest
+[INFO] Running org.apache.commons.io.file.TempDirectoryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.392 s -- in org.apache.commons.io.file.TempDirectoryTest
+[INFO] Running org.apache.commons.io.file.TempFileTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.214 s -- in org.apache.commons.io.file.TempFileTest
+[INFO] Running org.apache.commons.io.FileCleanerTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.558 s -- in org.apache.commons.io.FileCleanerTest
+[INFO] Running org.apache.commons.io.FileCleaningTrackerTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.520 s -- in org.apache.commons.io.FileCleaningTrackerTest
+[INFO] Running org.apache.commons.io.FileDeleteStrategyTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.456 s -- in org.apache.commons.io.FileDeleteStrategyTest
+[INFO] Running org.apache.commons.io.filefilter.AgeFileFilterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.507 s -- in org.apache.commons.io.filefilter.AgeFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.AndFileFilterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.206 s -- in org.apache.commons.io.filefilter.AndFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.DirectoryFileFilterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.303 s -- in org.apache.commons.io.filefilter.DirectoryFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.EmptyFileFilterTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.785 s -- in org.apache.commons.io.filefilter.EmptyFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.FileFilterTest
+[INFO] Tests run: 55, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.904 s -- in org.apache.commons.io.filefilter.FileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.HiddenFileFilterTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.074 s -- in org.apache.commons.io.filefilter.HiddenFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.NameFileFilterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.388 s -- in org.apache.commons.io.filefilter.NameFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.NotFileFilterTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.104 s -- in org.apache.commons.io.filefilter.NotFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.OrFileFilterTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.184 s -- in org.apache.commons.io.filefilter.OrFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.PathMatcherFileFilterTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.242 s -- in org.apache.commons.io.filefilter.PathMatcherFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.RegexFileFilterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.213 s -- in org.apache.commons.io.filefilter.RegexFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.SymbolicLinkFileFilterTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.434 s -- in org.apache.commons.io.filefilter.SymbolicLinkFileFilterTest
+[INFO] Running org.apache.commons.io.filefilter.WildcardFileFilterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.414 s -- in org.apache.commons.io.filefilter.WildcardFileFilterTest
+[INFO] Running org.apache.commons.io.FilenameUtilsTest
+[WARNING] Tests run: 127, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 1.426 s -- in org.apache.commons.io.FilenameUtilsTest
+[INFO] Running org.apache.commons.io.FilenameUtilsWildcardTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.998 s -- in org.apache.commons.io.FilenameUtilsWildcardTest
+[INFO] Running org.apache.commons.io.FileSystemTest
+[INFO] Tests run: 112, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.341 s -- in org.apache.commons.io.FileSystemTest
+[INFO] Running org.apache.commons.io.FileSystemUtilsTest
+[INFO] Tests run: 47, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.541 s -- in org.apache.commons.io.FileSystemUtilsTest
+[INFO] Running org.apache.commons.io.FileUtilsCleanDirectoryTest
+[WARNING] Tests run: 5, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.353 s -- in org.apache.commons.io.FileUtilsCleanDirectoryTest
+[INFO] Running org.apache.commons.io.FileUtilsCleanSymlinksTest
+[WARNING] Tests run: 8, Failures: 0, Errors: 0, Skipped: 8, Time elapsed: 0.107 s -- in org.apache.commons.io.FileUtilsCleanSymlinksTest
+[INFO] Running org.apache.commons.io.FileUtilsCopyDirectoryToDirectoryTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.348 s -- in org.apache.commons.io.FileUtilsCopyDirectoryToDirectoryTest
+[INFO] Running org.apache.commons.io.FileUtilsCopyToFileTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.336 s -- in org.apache.commons.io.FileUtilsCopyToFileTest
+[INFO] Running org.apache.commons.io.FileUtilsDeleteDirectoryLinksTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[WARNING] Tests run: 16, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 4.057 s -- in org.apache.commons.io.FileUtilsDeleteDirectoryLinksTest
+[INFO] Running org.apache.commons.io.FileUtilsDeleteDirectoryLinuxTest
+[WARNING] Tests run: 11, Failures: 0, Errors: 0, Skipped: 11, Time elapsed: 0.046 s -- in org.apache.commons.io.FileUtilsDeleteDirectoryLinuxTest
+[INFO] Running org.apache.commons.io.FileUtilsDeleteDirectoryWindowsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.758 s -- in org.apache.commons.io.FileUtilsDeleteDirectoryWindowsTest
+[INFO] Running org.apache.commons.io.FileUtilsDirectoryContainsTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.591 s -- in org.apache.commons.io.FileUtilsDirectoryContainsTest
+[INFO] Running org.apache.commons.io.FileUtilsFileNewerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.274 s -- in org.apache.commons.io.FileUtilsFileNewerTest
+[INFO] Running org.apache.commons.io.FileUtilsListFilesTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.66 s -- in org.apache.commons.io.FileUtilsListFilesTest
+[INFO] Running org.apache.commons.io.FileUtilsTest
+[ERROR] Tests run: 256, Failures: 0, Errors: 3, Skipped: 7, Time elapsed: 6.545 s <<< FAILURE! -- in org.apache.commons.io.FileUtilsTest
+[ERROR] org.apache.commons.io.FileUtilsTest.testCopyDirectory_SymbolicLinkExternalFile -- Time elapsed: 0.013 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-10539377826722831541\FileUtilsTest\real_directory\link_to_file -> C:\Users\gusta\AppData\Local\Temp\junit-10539377826722831541\FileUtilsTest\destination\link_to_file: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.FileUtils.copyFile(FileUtils.java:883)
+	at org.apache.commons.io.FileUtils.doCopyDirectory(FileUtils.java:1393)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:753)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:684)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:583)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:554)
+	at org.apache.commons.io.FileUtilsTest.testCopyDirectory_SymbolicLinkExternalFile(FileUtilsTest.java:861)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] org.apache.commons.io.FileUtilsTest.testCopyDirectory_brokenSymbolicLink -- Time elapsed: 0.015 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-16906763999171166958\FileUtilsTest\source_directory\linkfile -> C:\Users\gusta\AppData\Local\Temp\junit-16906763999171166958\FileUtilsTest\destination\linkfile: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.FileUtils.copyFile(FileUtils.java:883)
+	at org.apache.commons.io.FileUtils.doCopyDirectory(FileUtils.java:1393)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:753)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:684)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:583)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:554)
+	at org.apache.commons.io.FileUtilsTest.testCopyDirectory_brokenSymbolicLink(FileUtilsTest.java:802)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] org.apache.commons.io.FileUtilsTest.testCopyDirectory_SymbolicLink -- Time elapsed: 0.016 s <<< ERROR!
+java.nio.file.FileSystemException: C:\Users\gusta\AppData\Local\Temp\junit-2135604699490081442\FileUtilsTest\source_directory\linkfile -> C:\Users\gusta\AppData\Local\Temp\junit-2135604699490081442\FileUtilsTest\destination\linkfile: O cliente n�o tem o privil�gio necess�rio
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsFileCopy.copy(WindowsFileCopy.java:220)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.copy(WindowsFileSystemProvider.java:282)
+	at java.base/java.nio.file.Files.copy(Files.java:1305)
+	at org.apache.commons.io.FileUtils.copyFile(FileUtils.java:883)
+	at org.apache.commons.io.FileUtils.doCopyDirectory(FileUtils.java:1393)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:753)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:684)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:583)
+	at org.apache.commons.io.FileUtils.copyDirectory(FileUtils.java:554)
+	at org.apache.commons.io.FileUtilsTest.testCopyDirectory_SymbolicLink(FileUtilsTest.java:832)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] Running org.apache.commons.io.FileUtilsWaitForTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.217 s -- in org.apache.commons.io.FileUtilsWaitForTest
+[INFO] Running org.apache.commons.io.function.EraseTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 s -- in org.apache.commons.io.function.EraseTest
+[INFO] Running org.apache.commons.io.function.IOBaseStreamTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.305 s -- in org.apache.commons.io.function.IOBaseStreamTest
+[INFO] Running org.apache.commons.io.function.IOBiConsumerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.208 s -- in org.apache.commons.io.function.IOBiConsumerTest
+[INFO] Running org.apache.commons.io.function.IOBiFunctionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.204 s -- in org.apache.commons.io.function.IOBiFunctionTest
+[INFO] Running org.apache.commons.io.function.IOBinaryOperatorStreamTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.238 s -- in org.apache.commons.io.function.IOBinaryOperatorStreamTest
+[INFO] Running org.apache.commons.io.function.IOBooleanSupplierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.222 s -- in org.apache.commons.io.function.IOBooleanSupplierTest
+[INFO] Running org.apache.commons.io.function.IOComparatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.209 s -- in org.apache.commons.io.function.IOComparatorTest
+[INFO] Running org.apache.commons.io.function.IOConsumerTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.335 s -- in org.apache.commons.io.function.IOConsumerTest
+[INFO] Running org.apache.commons.io.function.IOFunctionTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 s -- in org.apache.commons.io.function.IOFunctionTest
+[INFO] Running org.apache.commons.io.function.IOIntConsumerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.223 s -- in org.apache.commons.io.function.IOIntConsumerTest
+[INFO] Running org.apache.commons.io.function.IOIntSupplierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.271 s -- in org.apache.commons.io.function.IOIntSupplierTest
+[INFO] Running org.apache.commons.io.function.IOIterableTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.174 s -- in org.apache.commons.io.function.IOIterableTest
+[INFO] Running org.apache.commons.io.function.IOIteratorAdapterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.279 s -- in org.apache.commons.io.function.IOIteratorAdapterTest
+[INFO] Running org.apache.commons.io.function.IOIteratorTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.262 s -- in org.apache.commons.io.function.IOIteratorTest
+[INFO] Running org.apache.commons.io.function.IOLongSupplierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.261 s -- in org.apache.commons.io.function.IOLongSupplierTest
+[INFO] Running org.apache.commons.io.function.IOPredicateTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.197 s -- in org.apache.commons.io.function.IOPredicateTest
+[INFO] Running org.apache.commons.io.function.IOQuadFunctionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.140 s -- in org.apache.commons.io.function.IOQuadFunctionTest
+[INFO] Running org.apache.commons.io.function.IORunnableTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.194 s -- in org.apache.commons.io.function.IORunnableTest
+[INFO] Running org.apache.commons.io.function.IOSpliteratorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.213 s -- in org.apache.commons.io.function.IOSpliteratorTest
+[INFO] Running org.apache.commons.io.function.IOStreamTest
+[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.520 s -- in org.apache.commons.io.function.IOStreamTest
+[INFO] Running org.apache.commons.io.function.IOSupplierTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.175 s -- in org.apache.commons.io.function.IOSupplierTest
+[INFO] Running org.apache.commons.io.function.IOTriConsumerTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 s -- in org.apache.commons.io.function.IOTriConsumerTest
+[INFO] Running org.apache.commons.io.function.IOTriFunctionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in org.apache.commons.io.function.IOTriFunctionTest
+[INFO] Running org.apache.commons.io.function.IOUnaryOperatorTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.172 s -- in org.apache.commons.io.function.IOUnaryOperatorTest
+[INFO] Running org.apache.commons.io.function.UncheckTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.299 s -- in org.apache.commons.io.function.UncheckTest
+[INFO] Running org.apache.commons.io.HexDumpTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 s -- in org.apache.commons.io.HexDumpTest
+[INFO] Running org.apache.commons.io.input.AbstractCharacterFilterReaderTest
+[INFO] Tests run: 61, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.639 s -- in org.apache.commons.io.input.AbstractCharacterFilterReaderTest
+[INFO] Running org.apache.commons.io.input.AutoCloseInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.423 s -- in org.apache.commons.io.input.AutoCloseInputStreamTest
+[INFO] Running org.apache.commons.io.input.BOMInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[WARNING] Tests run: 72, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 2.796 s -- in org.apache.commons.io.input.BOMInputStreamTest
+[INFO] Running org.apache.commons.io.input.BoundedInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 35, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.570 s -- in org.apache.commons.io.input.BoundedInputStreamTest
+[INFO] Running org.apache.commons.io.input.BoundedReaderTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.820 s -- in org.apache.commons.io.input.BoundedReaderTest
+[INFO] Running org.apache.commons.io.input.BrokenInputStreamTest
+[INFO] Tests run: 68, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.638 s -- in org.apache.commons.io.input.BrokenInputStreamTest
+[INFO] Running org.apache.commons.io.input.BrokenReaderTest
+[INFO] Tests run: 119, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.738 s -- in org.apache.commons.io.input.BrokenReaderTest
+[INFO] Running org.apache.commons.io.input.buffer.CircularBufferInputStreamTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 s -- in org.apache.commons.io.input.buffer.CircularBufferInputStreamTest
+[INFO] Running org.apache.commons.io.input.buffer.CircularByteBufferTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.338 s -- in org.apache.commons.io.input.buffer.CircularByteBufferTest
+[INFO] Running org.apache.commons.io.input.buffer.PeekableInputStreamTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.220 s -- in org.apache.commons.io.input.buffer.PeekableInputStreamTest
+[INFO] Running org.apache.commons.io.input.BufferedFileChannelInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.049 s -- in org.apache.commons.io.input.BufferedFileChannelInputStreamTest
+[INFO] Running org.apache.commons.io.input.ByteBufferCleanerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.227 s -- in org.apache.commons.io.input.ByteBufferCleanerTest
+[INFO] Running org.apache.commons.io.input.CharacterFilterReaderIntPredicateTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.267 s -- in org.apache.commons.io.input.CharacterFilterReaderIntPredicateTest
+[INFO] Running org.apache.commons.io.input.CharacterFilterReaderTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.170 s -- in org.apache.commons.io.input.CharacterFilterReaderTest
+[INFO] Running org.apache.commons.io.input.CharacterSetFilterReaderTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.213 s -- in org.apache.commons.io.input.CharacterSetFilterReaderTest
+[INFO] Running org.apache.commons.io.input.CharSequenceInputStreamTest
+[INFO] Tests run: 576, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.677 s -- in org.apache.commons.io.input.CharSequenceInputStreamTest
+[INFO] Running org.apache.commons.io.input.CharSequenceReaderTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.517 s -- in org.apache.commons.io.input.CharSequenceReaderTest
+[INFO] Running org.apache.commons.io.input.ChecksumInputStreamTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.301 s -- in org.apache.commons.io.input.ChecksumInputStreamTest
+[INFO] Running org.apache.commons.io.input.CircularInputStreamTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 s -- in org.apache.commons.io.input.CircularInputStreamTest
+[INFO] Running org.apache.commons.io.input.ClassLoaderObjectInputStreamTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.263 s -- in org.apache.commons.io.input.ClassLoaderObjectInputStreamTest
+[INFO] Running org.apache.commons.io.input.ClosedInputStreamTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.190 s -- in org.apache.commons.io.input.ClosedInputStreamTest
+[INFO] Running org.apache.commons.io.input.ClosedReaderTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.178 s -- in org.apache.commons.io.input.ClosedReaderTest
+[INFO] Running org.apache.commons.io.input.CloseShieldInputStreamTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.204 s -- in org.apache.commons.io.input.CloseShieldInputStreamTest
+[INFO] Running org.apache.commons.io.input.CloseShieldReaderTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.097 s -- in org.apache.commons.io.input.CloseShieldReaderTest
+[INFO] Running org.apache.commons.io.input.compatibility.XmlStreamReaderUtilitiesCompatibilityTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.343 s -- in org.apache.commons.io.input.compatibility.XmlStreamReaderUtilitiesCompatibilityTest
+[INFO] Running org.apache.commons.io.input.CountingInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.449 s -- in org.apache.commons.io.input.CountingInputStreamTest
+[INFO] Running org.apache.commons.io.input.InfiniteCircularInputStreamTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.181 s -- in org.apache.commons.io.input.InfiniteCircularInputStreamTest
+[INFO] Running org.apache.commons.io.input.MarkShieldInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 52, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.481 s -- in org.apache.commons.io.input.MarkShieldInputStreamTest
+[INFO] Running org.apache.commons.io.input.MemoryMappedFileInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 50, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.395 s -- in org.apache.commons.io.input.MemoryMappedFileInputStreamTest
+[INFO] Running org.apache.commons.io.input.MessageDigestCalculatingInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.505 s -- in org.apache.commons.io.input.MessageDigestCalculatingInputStreamTest
+[INFO] Running org.apache.commons.io.input.MessageDigestInputStreamTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.309 s -- in org.apache.commons.io.input.MessageDigestInputStreamTest
+[INFO] Running org.apache.commons.io.input.NullInputStreamTest
+[INFO] Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.584 s -- in org.apache.commons.io.input.NullInputStreamTest
+[INFO] Running org.apache.commons.io.input.NullReaderTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.153 s -- in org.apache.commons.io.input.NullReaderTest
+[INFO] Running org.apache.commons.io.input.ObservableInputStreamTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.328 s -- in org.apache.commons.io.input.ObservableInputStreamTest
+[INFO] Running org.apache.commons.io.input.ProxyInputStreamTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.330 s -- in org.apache.commons.io.input.ProxyInputStreamTest
+[INFO] Running org.apache.commons.io.input.ProxyReaderTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.248 s -- in org.apache.commons.io.input.ProxyReaderTest
+[INFO] Running org.apache.commons.io.input.QueueInputStreamTest
+[WARNING] Tests run: 141, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 1.466 s -- in org.apache.commons.io.input.QueueInputStreamTest
+[INFO] Running org.apache.commons.io.input.RandomAccessFileInputStreamTest
+[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.821 s -- in org.apache.commons.io.input.RandomAccessFileInputStreamTest
+[INFO] Running org.apache.commons.io.input.ReadAheadInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.63 s -- in org.apache.commons.io.input.ReadAheadInputStreamTest
+[INFO] Running org.apache.commons.io.input.ReaderInputStreamTest
+[Fatal Error] :1:1: Fim prematuro do arquivo.
+[Fatal Error] :1:1: Fim prematuro do arquivo.
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.767 s -- in org.apache.commons.io.input.ReaderInputStreamTest
+[INFO] Running org.apache.commons.io.input.ReversedLinesFileReaderParamBlockSizeTest
+[INFO] Tests run: 113, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.034 s -- in org.apache.commons.io.input.ReversedLinesFileReaderParamBlockSizeTest
+[INFO] Running org.apache.commons.io.input.ReversedLinesFileReaderParamFileTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.499 s -- in org.apache.commons.io.input.ReversedLinesFileReaderParamFileTest
+[INFO] Running org.apache.commons.io.input.ReversedLinesFileReaderSimpleTest
+[INFO] Tests run: 207, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.49 s -- in org.apache.commons.io.input.ReversedLinesFileReaderSimpleTest
+[INFO] Running org.apache.commons.io.input.SequenceReaderTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in org.apache.commons.io.input.SequenceReaderTest
+[INFO] Running org.apache.commons.io.input.SwappedDataInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.206 s -- in org.apache.commons.io.input.SwappedDataInputStreamTest
+[INFO] Running org.apache.commons.io.input.TaggedInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.639 s -- in org.apache.commons.io.input.TaggedInputStreamTest
+[INFO] Running org.apache.commons.io.input.TaggedReaderTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.233 s -- in org.apache.commons.io.input.TaggedReaderTest
+[INFO] Running org.apache.commons.io.input.TailerCloseTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.725 s -- in org.apache.commons.io.input.TailerCloseTest
+[INFO] Running org.apache.commons.io.input.TailerPartialLineTest
+[INFO] Tests run: 96, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.171 s -- in org.apache.commons.io.input.TailerPartialLineTest
+[INFO] Running org.apache.commons.io.input.TailerReopenTest
+[WARNING] Tests run: 17, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.892 s -- in org.apache.commons.io.input.TailerReopenTest
+[INFO] Running org.apache.commons.io.input.TailerRotationMissingPathTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.102 s -- in org.apache.commons.io.input.TailerRotationMissingPathTest
+[INFO] Running org.apache.commons.io.input.TailerRotationTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.610 s -- in org.apache.commons.io.input.TailerRotationTest
+[INFO] Running org.apache.commons.io.input.TailerStaleReaderTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.565 s -- in org.apache.commons.io.input.TailerStaleReaderTest
+[INFO] Running org.apache.commons.io.input.TailerTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[WARNING] Tests run: 50, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 33.47 s -- in org.apache.commons.io.input.TailerTest
+[INFO] Running org.apache.commons.io.input.TeeInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.033 s -- in org.apache.commons.io.input.TeeInputStreamTest
+[INFO] Running org.apache.commons.io.input.TeeReaderTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.240 s -- in org.apache.commons.io.input.TeeReaderTest
+[INFO] Running org.apache.commons.io.input.ThrottledInputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.947 s -- in org.apache.commons.io.input.ThrottledInputStreamTest
+[INFO] Running org.apache.commons.io.input.TimestampedObserverTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.180 s -- in org.apache.commons.io.input.TimestampedObserverTest
+[INFO] Running org.apache.commons.io.input.UncheckedBufferedReaderTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.292 s -- in org.apache.commons.io.input.UncheckedBufferedReaderTest
+[INFO] Running org.apache.commons.io.input.UncheckedFilterInputStreamTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.211 s -- in org.apache.commons.io.input.UncheckedFilterInputStreamTest
+[INFO] Running org.apache.commons.io.input.UncheckedFilterReaderTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.254 s -- in org.apache.commons.io.input.UncheckedFilterReaderTest
+[INFO] Running org.apache.commons.io.input.UnixLineEndingInputStreamTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.164 s -- in org.apache.commons.io.input.UnixLineEndingInputStreamTest
+[INFO] Running org.apache.commons.io.input.UnsynchronizedBufferedInputStreamTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.341 s -- in org.apache.commons.io.input.UnsynchronizedBufferedInputStreamTest
+[INFO] Running org.apache.commons.io.input.UnsynchronizedBufferedReaderTest
+[INFO] Tests run: 29, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.403 s -- in org.apache.commons.io.input.UnsynchronizedBufferedReaderTest
+[INFO] Running org.apache.commons.io.input.UnsynchronizedByteArrayInputStreamTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.458 s -- in org.apache.commons.io.input.UnsynchronizedByteArrayInputStreamTest
+[INFO] Running org.apache.commons.io.input.UnsynchronizedFilterInputStreamTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.395 s -- in org.apache.commons.io.input.UnsynchronizedFilterInputStreamTest
+[INFO] Running org.apache.commons.io.input.WindowsLineEndingInputStreamTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.329 s -- in org.apache.commons.io.input.WindowsLineEndingInputStreamTest
+[INFO] Running org.apache.commons.io.input.XmlStreamReaderTest
+[INFO] Tests run: 200, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.617 s -- in org.apache.commons.io.input.XmlStreamReaderTest
+[INFO] Running org.apache.commons.io.input.XmlStreamReaderUtilitiesTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.297 s -- in org.apache.commons.io.input.XmlStreamReaderUtilitiesTest
+[INFO] Running org.apache.commons.io.IOCaseTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.422 s -- in org.apache.commons.io.IOCaseTest
+[INFO] Running org.apache.commons.io.IOExceptionListTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 s -- in org.apache.commons.io.IOExceptionListTest
+[INFO] Running org.apache.commons.io.IOExceptionWithCauseTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.178 s -- in org.apache.commons.io.IOExceptionWithCauseTest
+[INFO] Running org.apache.commons.io.IOIndexedExceptionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.165 s -- in org.apache.commons.io.IOIndexedExceptionTest
+[INFO] Running org.apache.commons.io.IORandomAccessFileTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.937 s -- in org.apache.commons.io.IORandomAccessFileTest
+[INFO] Running org.apache.commons.io.IOUtilsConcurrentTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.960 s -- in org.apache.commons.io.IOUtilsConcurrentTest
+[INFO] Running org.apache.commons.io.IOUtilsCopyTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.500 s -- in org.apache.commons.io.IOUtilsCopyTest
+[INFO] Running org.apache.commons.io.IOUtilsMultithreadedSkipTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.319 s -- in org.apache.commons.io.IOUtilsMultithreadedSkipTest
+[INFO] Running org.apache.commons.io.IOUtilsTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[WARNING] Tests run: 175, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 6.747 s -- in org.apache.commons.io.IOUtilsTest
+[INFO] Running org.apache.commons.io.IOUtilsWriteTest
+[INFO] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.306 s -- in org.apache.commons.io.IOUtilsWriteTest
+[INFO] Running org.apache.commons.io.LineIteratorTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.365 s -- in org.apache.commons.io.LineIteratorTest
+[INFO] Running org.apache.commons.io.monitor.FileAlterationMonitorTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.231 s -- in org.apache.commons.io.monitor.FileAlterationMonitorTest
+[INFO] Running org.apache.commons.io.monitor.FileAlterationObserverTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.605 s -- in org.apache.commons.io.monitor.FileAlterationObserverTest
+[INFO] Running org.apache.commons.io.monitor.FileAlterationObserverWithListenerExceptionTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.533 s -- in org.apache.commons.io.monitor.FileAlterationObserverWithListenerExceptionTest
+[INFO] Running org.apache.commons.io.monitor.FileEntryTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 39, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.559 s -- in org.apache.commons.io.monitor.FileEntryTest
+[INFO] Running org.apache.commons.io.monitor.SerializableFileTimeTest
+[INFO] Tests run: 77, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.434 s -- in org.apache.commons.io.monitor.SerializableFileTimeTest
+[INFO] Running org.apache.commons.io.output.AppendableOutputStreamTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s -- in org.apache.commons.io.output.AppendableOutputStreamTest
+[INFO] Running org.apache.commons.io.output.AppendableWriterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in org.apache.commons.io.output.AppendableWriterTest
+[INFO] Running org.apache.commons.io.output.BrokenOutputStreamTest
+[INFO] Tests run: 67, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.542 s -- in org.apache.commons.io.output.BrokenOutputStreamTest
+[INFO] Running org.apache.commons.io.output.BrokenWriterTest
+[INFO] Tests run: 132, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.639 s -- in org.apache.commons.io.output.BrokenWriterTest
+[INFO] Running org.apache.commons.io.output.ByteArrayOutputStreamTest
+[INFO] Tests run: 48, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.680 s -- in org.apache.commons.io.output.ByteArrayOutputStreamTest
+[INFO] Running org.apache.commons.io.output.ChunkedOutputStreamTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 s -- in org.apache.commons.io.output.ChunkedOutputStreamTest
+[INFO] Running org.apache.commons.io.output.ChunkedWriterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.150 s -- in org.apache.commons.io.output.ChunkedWriterTest
+[INFO] Running org.apache.commons.io.output.ClosedOutputStreamTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in org.apache.commons.io.output.ClosedOutputStreamTest
+[INFO] Running org.apache.commons.io.output.ClosedWriterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 s -- in org.apache.commons.io.output.ClosedWriterTest
+[INFO] Running org.apache.commons.io.output.CloseShieldOutputStreamTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.146 s -- in org.apache.commons.io.output.CloseShieldOutputStreamTest
+[INFO] Running org.apache.commons.io.output.CloseShieldWriterTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.786 s -- in org.apache.commons.io.output.CloseShieldWriterTest
+[INFO] Running org.apache.commons.io.output.CountingOutputStreamTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.190 s -- in org.apache.commons.io.output.CountingOutputStreamTest
+[INFO] Running org.apache.commons.io.output.DeferredFileOutputStreamTest
+[WARNING] Tests run: 176, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 1.616 s -- in org.apache.commons.io.output.DeferredFileOutputStreamTest
+[INFO] Running org.apache.commons.io.output.DemuxOutputStreamTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.382 s -- in org.apache.commons.io.output.DemuxOutputStreamTest
+[INFO] Running org.apache.commons.io.output.FileWriterWithEncodingTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.567 s -- in org.apache.commons.io.output.FileWriterWithEncodingTest
+[INFO] Running org.apache.commons.io.output.FlushShieldOutputStreamTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.230 s -- in org.apache.commons.io.output.FlushShieldOutputStreamTest
+[INFO] Running org.apache.commons.io.output.LockableFileWriterTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.312 s -- in org.apache.commons.io.output.LockableFileWriterTest
+[INFO] Running org.apache.commons.io.output.NullAppendableTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 s -- in org.apache.commons.io.output.NullAppendableTest
+[INFO] Running org.apache.commons.io.output.NullOutputStreamTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 s -- in org.apache.commons.io.output.NullOutputStreamTest
+[INFO] Running org.apache.commons.io.output.NullPrintStreamTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in org.apache.commons.io.output.NullPrintStreamTest
+[INFO] Running org.apache.commons.io.output.NullWriterTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 s -- in org.apache.commons.io.output.NullWriterTest
+[INFO] Running org.apache.commons.io.output.ProxyCollectionWriterTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.997 s -- in org.apache.commons.io.output.ProxyCollectionWriterTest
+[INFO] Running org.apache.commons.io.output.ProxyOutputStreamTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 s -- in org.apache.commons.io.output.ProxyOutputStreamTest
+[INFO] Running org.apache.commons.io.output.ProxyWriterTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 s -- in org.apache.commons.io.output.ProxyWriterTest
+[INFO] Running org.apache.commons.io.output.QueueOutputStreamTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.207 s -- in org.apache.commons.io.output.QueueOutputStreamTest
+[INFO] Running org.apache.commons.io.output.RandomAccessFileOutputStreamTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.626 s -- in org.apache.commons.io.output.RandomAccessFileOutputStreamTest
+[INFO] Running org.apache.commons.io.output.StringBuilderWriterTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.159 s -- in org.apache.commons.io.output.StringBuilderWriterTest
+[INFO] Running org.apache.commons.io.output.TaggedOutputStreamTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.174 s -- in org.apache.commons.io.output.TaggedOutputStreamTest
+[INFO] Running org.apache.commons.io.output.TaggedWriterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.246 s -- in org.apache.commons.io.output.TaggedWriterTest
+[INFO] Running org.apache.commons.io.output.TeeOutputStreamTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.758 s -- in org.apache.commons.io.output.TeeOutputStreamTest
+[INFO] Running org.apache.commons.io.output.TeeWriterTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.875 s -- in org.apache.commons.io.output.TeeWriterTest
+[INFO] Running org.apache.commons.io.output.ThresholdingOutputStreamTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.200 s -- in org.apache.commons.io.output.ThresholdingOutputStreamTest
+[INFO] Running org.apache.commons.io.output.UncheckedAppendableTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in org.apache.commons.io.output.UncheckedAppendableTest
+[INFO] Running org.apache.commons.io.output.UncheckedFilterOutputStreamTest
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.226 s -- in org.apache.commons.io.output.UncheckedFilterOutputStreamTest
+[INFO] Running org.apache.commons.io.output.UncheckedFilterWriterTest
+[WARNING] Tests run: 26, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 0.205 s -- in org.apache.commons.io.output.UncheckedFilterWriterTest
+[INFO] Running org.apache.commons.io.output.WriterOutputStreamTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.381 s -- in org.apache.commons.io.output.WriterOutputStreamTest
+[INFO] Running org.apache.commons.io.output.XmlStreamWriterTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.206 s -- in org.apache.commons.io.output.XmlStreamWriterTest
+[INFO] Running org.apache.commons.io.RandomAccessFileModeTest
+[INFO] Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.648 s -- in org.apache.commons.io.RandomAccessFileModeTest
+[INFO] Running org.apache.commons.io.RandomAccessFilesTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.906 s -- in org.apache.commons.io.RandomAccessFilesTest
+[INFO] Running org.apache.commons.io.serialization.FullClassNameMatcherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 s -- in org.apache.commons.io.serialization.FullClassNameMatcherTest
+[INFO] Running org.apache.commons.io.serialization.MoreComplexObjectTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.264 s -- in org.apache.commons.io.serialization.MoreComplexObjectTest
+[INFO] Running org.apache.commons.io.serialization.ProxyTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.387 s -- in org.apache.commons.io.serialization.ProxyTest
+[INFO] Running org.apache.commons.io.serialization.RegexpClassNameMatcherTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in org.apache.commons.io.serialization.RegexpClassNameMatcherTest
+[INFO] Running org.apache.commons.io.serialization.ValidatingObjectInputStreamFilterTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.512 s -- in org.apache.commons.io.serialization.ValidatingObjectInputStreamFilterTest
+[INFO] Running org.apache.commons.io.serialization.ValidatingObjectInputStreamStrictTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.196 s -- in org.apache.commons.io.serialization.ValidatingObjectInputStreamStrictTest
+[INFO] Running org.apache.commons.io.serialization.ValidatingObjectInputStreamTest
+[INFO] Tests run: 45, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.457 s -- in org.apache.commons.io.serialization.ValidatingObjectInputStreamTest
+[INFO] Running org.apache.commons.io.serialization.WildcardClassNameMatcherTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.141 s -- in org.apache.commons.io.serialization.WildcardClassNameMatcherTest
+[INFO] Running org.apache.commons.io.StandardLineSeparatorTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.100 s -- in org.apache.commons.io.StandardLineSeparatorTest
+[INFO] Running org.apache.commons.io.StreamIteratorTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in org.apache.commons.io.StreamIteratorTest
+[INFO] Running org.apache.commons.io.TaggedIOExceptionTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.150 s -- in org.apache.commons.io.TaggedIOExceptionTest
+[INFO] Running org.apache.commons.io.ThreadMonitorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.425 s -- in org.apache.commons.io.ThreadMonitorTest
+[INFO] Running org.apache.commons.io.UncheckedIOExceptionsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in org.apache.commons.io.UncheckedIOExceptionsTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   FileUtilsTest.testCopyDirectory_SymbolicLink:832 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-2135604699490081442\FileUtilsTest\source_directory\linkfile -> C:\Users\gusta\AppData\Local\Temp\junit-2135604699490081442\FileUtilsTest\destination\linkfile: O cliente n�o tem o privil�gio necess�rio
+[ERROR]   FileUtilsTest.testCopyDirectory_SymbolicLinkExternalFile:861 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-10539377826722831541\FileUtilsTest\real_directory\link_to_file -> C:\Users\gusta\AppData\Local\Temp\junit-10539377826722831541\FileUtilsTest\destination\link_to_file: O cliente n�o tem o privil�gio necess�rio
+[ERROR]   FileUtilsTest.testCopyDirectory_brokenSymbolicLink:802 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-16906763999171166958\FileUtilsTest\source_directory\linkfile -> C:\Users\gusta\AppData\Local\Temp\junit-16906763999171166958\FileUtilsTest\destination\linkfile: O cliente n�o tem o privil�gio necess�rio
+[ERROR]   PathUtilsCopyTest.testCopyDirectoryPreservesSymlinks:236 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-8230885889525241709\source\dir\link-to-file -> C:\Users\gusta\AppData\Local\Temp\junit-8230885889525241709\target\dir\link-to-file: O cliente n�o tem o privil�gio necess�rio
+[ERROR]   PathUtilsCopyTest.testCopyDirectoryTargetInsideSourceWithCopyOptions:322 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-3748297771090823070\PathUtilsCopyTest\source\link -> C:\Users\gusta\AppData\Local\Temp\junit-3748297771090823070\PathUtilsCopyTest\source\dest\link: O cliente n�o tem o privil�gio necess�rio
+[ERROR]   PathUtilsCopyTest.testCopyDirectoryWithNoFollowLinksPreservesAbsoluteSymbolicLinkToFile:470 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-8228754926996966000\PathUtilsCopyTest\source\dir\symlink -> C:\Users\gusta\AppData\Local\Temp\junit-8228754926996966000\PathUtilsCopyTest\target\dir\symlink: O cliente n�o tem o privil�gio necess�rio
+[ERROR]   PathUtilsCopyTest.testCopyDirectoryWithNoFollowLinksPreservesRelativeSymbolicLinkToFile:574 � FileSystem C:\Users\gusta\AppData\Local\Temp\junit-9592754445108166562\PathUtilsCopyTest\source\dir\symlink -> C:\Users\gusta\AppData\Local\Temp\junit-9592754445108166562\PathUtilsCopyTest\target\dir\symlink: O cliente n�o tem o privil�gio necess�rio
+[INFO] 
+[ERROR] Tests run: 7741, Failures: 0, Errors: 7, Skipped: 62
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11:33 min
+[INFO] Finished at: 2026-12-04T07:52:27-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.6.1:test (default-test) on project commons-io: 
+[ERROR] 
+[ERROR] See D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+FOCO ANTES: mvn -Dtest=FileWriterWithEncodingTest test
+
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< commons-io:commons-io >------------------------
+[INFO] Building Apache Commons IO 2.23.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (enforce-maven-version) @ commons-io ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- enforcer:3.6.3:enforce (enforce-java-version) @ commons-io ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- apache-rat:0.18:check (rat-check) @ commons-io ---
+[INFO] No issues found.
+[INFO] 
+[INFO] --- artifact:3.7.0:check-buildplan (check-buildplan) @ commons-io ---
+[INFO] No known issue in 20 plugins
+[INFO] 
+[INFO] --- build-helper:3.6.2:parse-version (parse-version) @ commons-io ---
+[INFO] 
+[INFO] --- antrun:3.2.0:run (javadoc.resources) @ commons-io ---
+[INFO] Executing tasks
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- remote-resources:3.3.0:process (process-resource-bundles) @ commons-io ---
+[INFO] Skipping remote resources execution.
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ commons-io ---
+[INFO] skip non existing resourceDirectory D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\src\main\resources
+[INFO] Copying 2 resources from . to target\classes\META-INF
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ commons-io ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- bundle:6.2.0:manifest (bundle-manifest) @ commons-io ---
+[INFO] Writing manifest: D:\estudos\2026.2\trabalho_final_reuso\artigo\codigos\commons-io-refactor\target\osgi\MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ commons-io ---
+[INFO] Copying 68 resources from src\test\resources to target\test-classes
+[INFO] Copying 2 resources from . to target\test-classes\META-INF
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ commons-io ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- jacoco:0.8.16:prepare-agent (prepare-agent) @ commons-io ---
+[INFO] argLine set to -javaagent:C:\\Users\\gusta\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.16\\org.jacoco.agent-0.8.16-runtime.jar=destfile=D:\\estudos\\2026.2\\trabalho_final_reuso\\artigo\\codigos\\commons-io-refactor\\target\\jacoco.exec,exclclassloader=jdk.internal.loader.ClassLoaders$PlatformClassLoader -XX:+EnableDynamicAgentLoading
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ commons-io ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.io.output.FileWriterWithEncodingTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.457 s -- in org.apache.commons.io.output.FileWriterWithEncodingTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.381 s
+[INFO] Finished at: 2026-12-04T08:07:49-03:00
+[INFO] ------------------------------------------------------------------------
+

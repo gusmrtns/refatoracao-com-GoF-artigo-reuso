@@ -1,0 +1,68 @@
+diff --git a/src/main/java/org/jsoup/helper/HttpConnection.java b/src/main/java/org/jsoup/helper/HttpConnection.java
+index 292e5076..2dd0586f 100644
+--- a/src/main/java/org/jsoup/helper/HttpConnection.java
++++ b/src/main/java/org/jsoup/helper/HttpConnection.java
+@@ -1313,10 +1313,29 @@ public class HttpConnection implements Connection {
+         }
+ 
+         private static void implWritePost(final HttpConnection.Request req, final BufferedWriter w, final OutputStream outputStream) throws IOException {
+-            final Collection<Connection.KeyVal> data = req.data();
+             final String boundary = req.mimeBoundary;
+ 
++            final RequestBodyWriter writer;
+             if (boundary != null) { // a multipart post
++                writer = MultipartRequestBodyWriter.INSTANCE;
++            } else if (req.body != null) { // a single body (bytes or plain text);  data will be in query string
++                writer = SingleRequestBodyWriter.INSTANCE;
++            } else { // regular form data (application/x-www-form-urlencoded)
++                writer = FormUrlEncodedRequestBodyWriter.INSTANCE;
++            }
++            writer.write(req, w, outputStream);
++        }
++
++        private interface RequestBodyWriter {
++            void write(HttpConnection.Request req, BufferedWriter w, OutputStream outputStream) throws IOException;
++        }
++
++        private static class MultipartRequestBodyWriter implements RequestBodyWriter {
++            private static final MultipartRequestBodyWriter INSTANCE = new MultipartRequestBodyWriter();
++
++            public void write(final HttpConnection.Request req, final BufferedWriter w, final OutputStream outputStream) throws IOException {
++                final Collection<Connection.KeyVal> data = req.data();
++                final String boundary = req.mimeBoundary;
+                 for (Connection.KeyVal keyVal : data) {
+                     w.write("--");
+                     w.write(boundary);
+@@ -1346,7 +1365,13 @@ public class HttpConnection implements Connection {
+                 w.write("--");
+                 w.write(boundary);
+                 w.write("--");
+-            } else if (req.body != null) { // a single body (bytes or plain text);  data will be in query string
++            }
++        }
++
++        private static class SingleRequestBodyWriter implements RequestBodyWriter {
++            private static final SingleRequestBodyWriter INSTANCE = new SingleRequestBodyWriter();
++
++            public void write(final HttpConnection.Request req, final BufferedWriter w, final OutputStream outputStream) throws IOException {
+                 if (req.body instanceof String) {
+                     w.write((String) req.body);
+                 } else if (req.body instanceof InputStream) {
+@@ -1355,9 +1380,15 @@ public class HttpConnection implements Connection {
+                 } else {
+                     throw new IllegalStateException();
+                 }
+-            } else { // regular form data (application/x-www-form-urlencoded)
++            }
++        }
++
++        private static class FormUrlEncodedRequestBodyWriter implements RequestBodyWriter {
++            private static final FormUrlEncodedRequestBodyWriter INSTANCE = new FormUrlEncodedRequestBodyWriter();
++
++            public void write(final HttpConnection.Request req, final BufferedWriter w, final OutputStream outputStream) throws IOException {
+                 boolean first = true;
+-                for (Connection.KeyVal keyVal : data) {
++                for (Connection.KeyVal keyVal : req.data()) {
+                     if (!first) w.append('&');
+                     else first = false;
+ 

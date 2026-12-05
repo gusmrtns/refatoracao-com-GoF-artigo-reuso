@@ -1,0 +1,63 @@
+diff --git a/src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java b/src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java
+index 78f5e2822..36ba59588 100644
+--- a/src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java
++++ b/src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java
+@@ -204,13 +204,8 @@ private static OutputStreamWriter initWriter(final File file, final Object encod
+         final boolean fileExistedAlready = file.exists();
+         try {
+             outputStream = FileUtils.newOutputStream(file, append);
+-            if (encoding == null || encoding instanceof Charset) {
+-                return new OutputStreamWriter(outputStream, Charsets.toCharset((Charset) encoding));
+-            }
+-            if (encoding instanceof CharsetEncoder) {
+-                return new OutputStreamWriter(outputStream, (CharsetEncoder) encoding);
+-            }
+-            return new OutputStreamWriter(outputStream, (String) encoding);
++            final EncodingWriterFactory factory = EncodingWriterFactory.forEncoding(encoding);
++            return factory.create(outputStream, encoding);
+         } catch (final IOException | RuntimeException ex) {
+             IOUtils.closeQuietlySuppress(outputStream, ex);
+             if (!fileExistedAlready) {
+@@ -220,6 +215,42 @@ private static OutputStreamWriter initWriter(final File file, final Object encod
+         }
+     }
+ 
++    private interface EncodingWriterFactory {
++        EncodingWriterFactory CHARSET = new CharsetEncodingWriterFactory();
++        EncodingWriterFactory CHARSET_ENCODER = new CharsetEncoderWriterFactory();
++        EncodingWriterFactory STRING = new StringEncodingWriterFactory();
++
++        static EncodingWriterFactory forEncoding(final Object encoding) {
++            if (encoding == null || encoding instanceof Charset) {
++                return CHARSET;
++            }
++            if (encoding instanceof CharsetEncoder) {
++                return CHARSET_ENCODER;
++            }
++            return STRING;
++        }
++
++        OutputStreamWriter create(OutputStream outputStream, Object encoding) throws IOException;
++    }
++
++    private static final class CharsetEncodingWriterFactory implements EncodingWriterFactory {
++        public OutputStreamWriter create(final OutputStream outputStream, final Object encoding) throws IOException {
++            return new OutputStreamWriter(outputStream, Charsets.toCharset((Charset) encoding));
++        }
++    }
++
++    private static final class CharsetEncoderWriterFactory implements EncodingWriterFactory {
++        public OutputStreamWriter create(final OutputStream outputStream, final Object encoding) throws IOException {
++            return new OutputStreamWriter(outputStream, (CharsetEncoder) encoding);
++        }
++    }
++
++    private static final class StringEncodingWriterFactory implements EncodingWriterFactory {
++        public OutputStreamWriter create(final OutputStream outputStream, final Object encoding) throws IOException {
++            return new OutputStreamWriter(outputStream, (String) encoding);
++        }
++    }
++
+     @SuppressWarnings("resource") // caller closes
+     private FileWriterWithEncoding(final Builder builder) throws IOException {
+         super(initWriter(builder.checkOriginFile(), builder.getEncoder(), builder.append));

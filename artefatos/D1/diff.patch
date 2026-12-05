@@ -1,0 +1,225 @@
+diff --git a/src/main/java/org/joda/time/format/PeriodFormatterBuilder.java b/src/main/java/org/joda/time/format/PeriodFormatterBuilder.java
+index bd4d00f8..104c3c4e 100644
+--- a/src/main/java/org/joda/time/format/PeriodFormatterBuilder.java
++++ b/src/main/java/org/joda/time/format/PeriodFormatterBuilder.java
+@@ -70,11 +70,11 @@ import org.joda.time.ReadablePeriod;
+  * @see PeriodFormat
+  */
+ public class PeriodFormatterBuilder {
+-    private static final int PRINT_ZERO_RARELY_FIRST = 1;
+-    private static final int PRINT_ZERO_RARELY_LAST = 2;
+-    private static final int PRINT_ZERO_IF_SUPPORTED = 3;
+-    private static final int PRINT_ZERO_ALWAYS = 4;
+-    private static final int PRINT_ZERO_NEVER = 5;
++    private static final PrintZeroPolicy PRINT_ZERO_RARELY_FIRST = RarelyFirstPrintZeroPolicy.INSTANCE;
++    private static final PrintZeroPolicy PRINT_ZERO_RARELY_LAST = RarelyLastPrintZeroPolicy.INSTANCE;
++    private static final PrintZeroPolicy PRINT_ZERO_IF_SUPPORTED = IfSupportedPrintZeroPolicy.INSTANCE;
++    private static final PrintZeroPolicy PRINT_ZERO_ALWAYS = AlwaysPrintZeroPolicy.INSTANCE;
++    private static final PrintZeroPolicy PRINT_ZERO_NEVER = NeverPrintZeroPolicy.INSTANCE;
+     
+     private static final int YEARS = 0;
+     private static final int MONTHS = 1;
+@@ -88,10 +88,116 @@ public class PeriodFormatterBuilder {
+     private static final int SECONDS_OPTIONAL_MILLIS = 9;
+     private static final int MAX_FIELD = SECONDS_OPTIONAL_MILLIS;
+ 
++    interface PrintZeroPolicy {
++        PeriodType getPeriodType(ReadablePeriod period);
++        long getFieldValue(FieldFormatter fieldFormatter, ReadablePeriod period, PeriodType periodType, long value);
++        boolean isAlways();
++    }
++
++    static class NeverPrintZeroPolicy implements PrintZeroPolicy {
++        static final NeverPrintZeroPolicy INSTANCE = new NeverPrintZeroPolicy();
++
++        public PeriodType getPeriodType(ReadablePeriod period) {
++            return period.getPeriodType();
++        }
++
++        public long getFieldValue(FieldFormatter fieldFormatter, ReadablePeriod period, PeriodType periodType, long value) {
++            return Long.MAX_VALUE;
++        }
++
++        public boolean isAlways() {
++            return false;
++        }
++    }
++
++    static class RarelyFirstPrintZeroPolicy implements PrintZeroPolicy {
++        static final RarelyFirstPrintZeroPolicy INSTANCE = new RarelyFirstPrintZeroPolicy();
++
++        public PeriodType getPeriodType(ReadablePeriod period) {
++            return period.getPeriodType();
++        }
++
++        public long getFieldValue(FieldFormatter fieldFormatter, ReadablePeriod period, PeriodType periodType, long value) {
++            if (fieldFormatter.isZero(period) && fieldFormatter.iFieldFormatters[fieldFormatter.iFieldType] == fieldFormatter) {
++                int i = Math.min(fieldFormatter.iFieldType, 8);  // line split out for IBM JDK
++                i--;                                              // see bug 1660490
++                for (; i >= 0; i--) {
++                    if (fieldFormatter.isSupported(periodType, i) && fieldFormatter.iFieldFormatters[i] != null) {
++                        return Long.MAX_VALUE;
++                    }
++                }
++            } else {
++                return Long.MAX_VALUE;
++            }
++            return value;
++        }
++
++        public boolean isAlways() {
++            return false;
++        }
++    }
++
++    static class RarelyLastPrintZeroPolicy implements PrintZeroPolicy {
++        static final RarelyLastPrintZeroPolicy INSTANCE = new RarelyLastPrintZeroPolicy();
++
++        public PeriodType getPeriodType(ReadablePeriod period) {
++            return period.getPeriodType();
++        }
++
++        public long getFieldValue(FieldFormatter fieldFormatter, ReadablePeriod period, PeriodType periodType, long value) {
++            if (fieldFormatter.isZero(period) && fieldFormatter.iFieldFormatters[fieldFormatter.iFieldType] == fieldFormatter) {
++                for (int i = fieldFormatter.iFieldType + 1; i <= MAX_FIELD; i++) {
++                    if (fieldFormatter.isSupported(periodType, i) && fieldFormatter.iFieldFormatters[i] != null) {
++                        return Long.MAX_VALUE;
++                    }
++                }
++            } else {
++                return Long.MAX_VALUE;
++            }
++            return value;
++        }
++
++        public boolean isAlways() {
++            return false;
++        }
++    }
++
++    static class IfSupportedPrintZeroPolicy implements PrintZeroPolicy {
++        static final IfSupportedPrintZeroPolicy INSTANCE = new IfSupportedPrintZeroPolicy();
++
++        public PeriodType getPeriodType(ReadablePeriod period) {
++            return period.getPeriodType();
++        }
++
++        public long getFieldValue(FieldFormatter fieldFormatter, ReadablePeriod period, PeriodType periodType, long value) {
++            return value;
++        }
++
++        public boolean isAlways() {
++            return false;
++        }
++    }
++
++    static class AlwaysPrintZeroPolicy implements PrintZeroPolicy {
++        static final AlwaysPrintZeroPolicy INSTANCE = new AlwaysPrintZeroPolicy();
++
++        public PeriodType getPeriodType(ReadablePeriod period) {
++            return null;
++        }
++
++        public long getFieldValue(FieldFormatter fieldFormatter, ReadablePeriod period, PeriodType periodType, long value) {
++            return value;
++        }
++
++        public boolean isAlways() {
++            return true;
++        }
++    }
++
+     private static final ConcurrentMap<String, Pattern> PATTERNS = new ConcurrentHashMap<String, Pattern>();
+ 
+     private int iMinPrintedDigits;
+-    private int iPrintZeroSetting;
++    private PrintZeroPolicy iPrintZeroSetting;
+     private int iMaxParsedDigits;
+     private boolean iRejectSignedValues;
+ 
+@@ -1346,7 +1452,7 @@ public class PeriodFormatterBuilder {
+     static class FieldFormatter
+             implements PeriodPrinter, PeriodParser {
+         private final int iMinPrintedDigits;
+-        private final int iPrintZeroSetting;
++        private final PrintZeroPolicy iPrintZeroSetting;
+         private final int iMaxParsedDigits;
+         private final boolean iRejectSignedValues;
+         
+@@ -1361,7 +1467,7 @@ public class PeriodFormatterBuilder {
+         private final PeriodFieldAffix iPrefix;
+         private final PeriodFieldAffix iSuffix;
+ 
+-        FieldFormatter(int minPrintedDigits, int printZeroSetting,
++        FieldFormatter(int minPrintedDigits, PrintZeroPolicy printZeroSetting,
+                        int maxParsedDigits, boolean rejectSignedValues,
+                        int fieldType, FieldFormatter[] fieldFormatters,
+                        PeriodFieldAffix prefix, PeriodFieldAffix suffix) {
+@@ -1413,7 +1519,7 @@ public class PeriodFormatterBuilder {
+             if (stopAt <= 0) {
+                 return 0;
+             }
+-            if (iPrintZeroSetting == PRINT_ZERO_ALWAYS || getFieldValue(period) != Long.MAX_VALUE) {
++            if (iPrintZeroSetting.isAlways() || getFieldValue(period) != Long.MAX_VALUE) {
+                 return 1;
+             }
+             return 0;
+@@ -1521,7 +1627,7 @@ public class PeriodFormatterBuilder {
+                 ReadWritablePeriod period, String text, 
+                 int position, Locale locale) {
+ 
+-            boolean mustParse = (iPrintZeroSetting == PRINT_ZERO_ALWAYS);
++            boolean mustParse = iPrintZeroSetting.isAlways();
+ 
+             // Shortcut test.
+             if (position >= text.length()) {
+@@ -1717,12 +1823,7 @@ public class PeriodFormatterBuilder {
+          * @return Long.MAX_VALUE if nothing to print, otherwise value
+          */
+         long getFieldValue(ReadablePeriod period) {
+-            PeriodType type;
+-            if (iPrintZeroSetting == PRINT_ZERO_ALWAYS) {
+-                type = null; // Don't need to check if supported.
+-            } else {
+-                type = period.getPeriodType();
+-            }
++            PeriodType type = iPrintZeroSetting.getPeriodType(period);
+             if (type != null && isSupported(type, iFieldType) == false) {
+                 return Long.MAX_VALUE;
+             }
+@@ -1766,34 +1867,7 @@ public class PeriodFormatterBuilder {
+ 
+             // determine if period is zero and this is the last field
+             if (value == 0) {
+-                switch (iPrintZeroSetting) {
+-                case PRINT_ZERO_NEVER:
+-                    return Long.MAX_VALUE;
+-                case PRINT_ZERO_RARELY_LAST:
+-                    if (isZero(period) && iFieldFormatters[iFieldType] == this) {
+-                        for (int i = iFieldType + 1; i <= MAX_FIELD; i++) {
+-                            if (isSupported(type, i) && iFieldFormatters[i] != null) {
+-                                return Long.MAX_VALUE;
+-                            }
+-                        }
+-                    } else {
+-                        return Long.MAX_VALUE;
+-                    }
+-                    break;
+-                case PRINT_ZERO_RARELY_FIRST:
+-                    if (isZero(period) && iFieldFormatters[iFieldType] == this) {
+-                        int i = Math.min(iFieldType, 8);  // line split out for IBM JDK
+-                        i--;                              // see bug 1660490
+-                        for (; i >= 0; i--) {
+-                            if (isSupported(type, i) && iFieldFormatters[i] != null) {
+-                                return Long.MAX_VALUE;
+-                            }
+-                        }
+-                    } else {
+-                        return Long.MAX_VALUE;
+-                    }
+-                    break;
+-                }
++                return iPrintZeroSetting.getFieldValue(this, period, type, value);
+             }
+ 
+             return value;
