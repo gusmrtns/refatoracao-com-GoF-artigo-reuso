@@ -1,0 +1,10 @@
+﻿Cenario: J1 (jsoup) - versao V1 (refatorada)
+Commit: 75249e92474690e775c956e73bebca9ef82c9414 (branch j1-v1-reconstruido), sobre d90d57521d931db7bf7ee464a4c0a1a9293db088
+Origem: reconstruido de artefatos/J1/diff.patch (SHA-256 EC3643F1800FD1B893FB8765A8E6394F98660B3718A3F7BCFD3091291FA65274)
+Verificacao: HttpConnection.java reconstruido identico byte a byte ao da pasta original do Copilot (SHA-256 431130FCFD8E74C24A138E3FD6F1BA3A8CE063685417370A66765C786F2A732D)
+Hash historico do commit original do Copilot (repositorio local apagado): 342478fc4e8c043708a638980421a9b04cc07570 (nao verificavel)
+JDK: Eclipse Adoptium 21.0.13.1
+CK: commit 8a1ef916d597d33ad619d748b616bb7dbc3f0c36 (mesmo comando do V0)
+SonarQube: Community Build 26.12.0.136340; sonar-maven-plugin 5.9.0.7382; projeto j1-v1
+Codigo gerado com GitHub Copilot e revisado pelos autores. Testes existentes: 2648 passam antes e depois (relatorio do Copilot).
+Data da consolidacao: 2026-12-06 06:30

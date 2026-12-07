@@ -1,0 +1,2400 @@
+﻿{
+    "paging":  {
+                   "pageIndex":  1,
+                   "pageSize":  500,
+                   "total":  103
+               },
+    "baseComponent":  {
+                          "key":  "j1-v1",
+                          "name":  "J1 V1 jsoup",
+                          "description":  "jsoup is a Java library that simplifies working with real-world HTML and XML. It offers an easy-to-use API for URL fetching, data parsing, extraction, and manipulation using DOM API methods, CSS, and xpath selectors. jsoup implements the WHATWG HTML5 specification, and parses HTML to the same DOM as modern browsers.",
+                          "qualifier":  "TRK",
+                          "measures":  [
+
+                                       ]
+                      },
+    "components":  [
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Attribute.java",
+                           "name":  "Attribute.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Attribute.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "53",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "81"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "189"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Attributes.java",
+                           "name":  "Attributes.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Attributes.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "130",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "148"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "499"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/AuthenticationHandler.java",
+                           "name":  "AuthenticationHandler.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/AuthenticationHandler.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "5",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "9"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "59"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/CDataNode.java",
+                           "name":  "CDataNode.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/CDataNode.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "5"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "26"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/CharacterReader.java",
+                           "name":  "CharacterReader.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/CharacterReader.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "132",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "164"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "502"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/safety/Cleaner.java",
+                           "name":  "Cleaner.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/safety/Cleaner.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "36",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "31"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "142"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/Collector.java",
+                           "name":  "Collector.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/Collector.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "8"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "38"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/CombiningEvaluator.java",
+                           "name":  "CombiningEvaluator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/CombiningEvaluator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "23",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "37"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "138"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "10",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Comment.java",
+                           "name":  "Comment.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Comment.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "4",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "13"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "46"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/Connection.java",
+                           "name":  "Connection.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/Connection.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "17"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "190"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/ControllableInputStream.java",
+                           "name":  "ControllableInputStream.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/ControllableInputStream.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "71",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "70"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "239"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/CookieUtil.java",
+                           "name":  "CookieUtil.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/CookieUtil.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "21",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "19"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "90"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/CssMatching.java",
+                           "name":  "CssMatching.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/CssMatching.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "66",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "71"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "166"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/DataNode.java",
+                           "name":  "DataNode.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/DataNode.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "7",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "10"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "35"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/DataUtil.java",
+                           "name":  "DataUtil.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/DataUtil.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "73",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "74"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "265"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Document.java",
+                           "name":  "Document.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Document.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "2",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "31",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "69"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "289"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "60",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/DocumentType.java",
+                           "name":  "DocumentType.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/DocumentType.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "13",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "22"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "76"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Element.java",
+                           "name":  "Element.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Element.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "181",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "316"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "1021"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/Elements.java",
+                           "name":  "Elements.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/Elements.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "68",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "111"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "348"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Entities.java",
+                           "name":  "Entities.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Entities.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "85",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "86"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "288"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/EntitiesData.java",
+                           "name":  "EntitiesData.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/EntitiesData.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "11"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/Evaluator.java",
+                           "name":  "Evaluator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/Evaluator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "97",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "263"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "852"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/EvaluatorInternals.java",
+                           "name":  "EvaluatorInternals.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/EvaluatorInternals.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "11",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "25"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "67"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/ForeignNames.java",
+                           "name":  "ForeignNames.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/ForeignNames.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "22",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "14"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "59"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/FormElement.java",
+                           "name":  "FormElement.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/FormElement.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "42",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "31"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "98"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/HasEvaluator.java",
+                           "name":  "HasEvaluator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/HasEvaluator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "40",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "42"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "102"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/HtmlTagOptions.java",
+                           "name":  "HtmlTagOptions.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/HtmlTagOptions.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "19",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "14"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "54"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/examples/HtmlToPlainText.java",
+                           "name":  "HtmlToPlainText.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/examples/HtmlToPlainText.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "34",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "28"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "113"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/HtmlTreeBuilder.java",
+                           "name":  "HtmlTreeBuilder.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/HtmlTreeBuilder.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "308",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "359"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "989"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/HtmlTreeBuilderState.java",
+                           "name":  "HtmlTreeBuilderState.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/HtmlTreeBuilderState.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "10",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "502"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "1660"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/HttpConnection.java",
+                           "name":  "HttpConnection.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/HttpConnection.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "164",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "270"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "1210"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "20",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/HttpStatusException.java",
+                           "name":  "HttpStatusException.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/HttpStatusException.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "3"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "17"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/Jsoup.java",
+                           "name":  "Jsoup.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/Jsoup.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "2",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "26"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "99"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/LeafNode.java",
+                           "name":  "LeafNode.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/LeafNode.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "20",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "43"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "148"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/LegacyMatching.java",
+                           "name":  "LegacyMatching.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/LegacyMatching.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "21",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "28"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "68"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/LegacyQueryParser.java",
+                           "name":  "LegacyQueryParser.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/LegacyQueryParser.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "26",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "22"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "83"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/LineMap.java",
+                           "name":  "LineMap.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/LineMap.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "12",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "18"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "44"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/examples/ListLinks.java",
+                           "name":  "ListLinks.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/examples/ListLinks.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "8",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "8"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "44"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/NamespaceBindings.java",
+                           "name":  "NamespaceBindings.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/NamespaceBindings.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "10",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "21"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "69"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Node.java",
+                           "name":  "Node.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Node.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "115",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "158"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "523"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/NodeEvaluator.java",
+                           "name":  "NodeEvaluator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/NodeEvaluator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "23"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "107"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/NodeFilter.java",
+                           "name":  "NodeFilter.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/NodeFilter.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "2"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "18"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/NodeInternals.java",
+                           "name":  "NodeInternals.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/NodeInternals.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "4",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "11"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "47"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/NodeIterator.java",
+                           "name":  "NodeIterator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/NodeIterator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "27",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "23"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "77"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/Nodes.java",
+                           "name":  "Nodes.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/Nodes.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "17",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "40"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "156"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/NodeTraversor.java",
+                           "name":  "NodeTraversor.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/NodeTraversor.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "76",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "41"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "119"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/NodeUtils.java",
+                           "name":  "NodeUtils.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/NodeUtils.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "2",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "7"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "42"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/NodeVisitor.java",
+                           "name":  "NodeVisitor.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/NodeVisitor.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "2"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "12"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/Normalizer.java",
+                           "name":  "Normalizer.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/Normalizer.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "16",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "16"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "33"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/examples/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/examples/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "1"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/safety/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/safety/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/package-info.java",
+                           "name":  "package-info.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/package-info.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "3"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/ParseError.java",
+                           "name":  "ParseError.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/ParseError.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "8"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "39"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/ParseErrorList.java",
+                           "name":  "ParseErrorList.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/ParseErrorList.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "7"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "31"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/Parser.java",
+                           "name":  "Parser.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/Parser.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "4",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "35"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "167"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/ParseSettings.java",
+                           "name":  "ParseSettings.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/ParseSettings.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "3",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "10"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "44"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:pom.xml",
+                           "name":  "pom.xml",
+                           "qualifier":  "FIL",
+                           "path":  "pom.xml",
+                           "language":  "xml",
+                           "measures":  [
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "604"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Printer.java",
+                           "name":  "Printer.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Printer.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "78",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "100"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "201"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/ProcessingInstruction.java",
+                           "name":  "ProcessingInstruction.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/ProcessingInstruction.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "13",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "27"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "95"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/Progress.java",
+                           "name":  "Progress.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/Progress.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "0"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "5"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/QueryCompat.java",
+                           "name":  "QueryCompat.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/QueryCompat.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "24",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "26"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "72"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/QueryMode.java",
+                           "name":  "QueryMode.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/QueryMode.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "3",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "3"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "14"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/QueryParser.java",
+                           "name":  "QueryParser.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/QueryParser.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "155",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "214"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "622"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/QuietAppendable.java",
+                           "name":  "QuietAppendable.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/QuietAppendable.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "3",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "15"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "67"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/Range.java",
+                           "name":  "Range.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/Range.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "47",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "102"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "314"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/Re2jRegex.java",
+                           "name":  "Re2jRegex.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/Re2jRegex.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "3",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "6"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "41"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/Regex.java",
+                           "name":  "Regex.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/Regex.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "7",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "14"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "75"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/RequestAuthenticator.java",
+                           "name":  "RequestAuthenticator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/RequestAuthenticator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "7"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "39"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/RequestDispatch.java",
+                           "name":  "RequestDispatch.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/RequestDispatch.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "9",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "6"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "36"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/RequestExecutor.java",
+                           "name":  "RequestExecutor.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/RequestExecutor.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "1"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "17"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/safety/Safelist.java",
+                           "name":  "Safelist.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/safety/Safelist.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "65",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "91"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "368"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "20",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/Selector.java",
+                           "name":  "Selector.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/Selector.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "18",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "34"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "115"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/SerializationException.java",
+                           "name":  "SerializationException.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/SerializationException.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "4"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "15"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/SharedConstants.java",
+                           "name":  "SharedConstants.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/SharedConstants.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "1"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "15"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/SimpleBufferedInput.java",
+                           "name":  "SimpleBufferedInput.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/SimpleBufferedInput.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "65",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "65"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "158"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/SimpleStreamReader.java",
+                           "name":  "SimpleStreamReader.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/SimpleStreamReader.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "27",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "22"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "84"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/SoftPool.java",
+                           "name":  "SoftPool.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/SoftPool.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "3",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "8"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "34"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/StreamParser.java",
+                           "name":  "StreamParser.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/StreamParser.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "47",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "65"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "225"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/internal/StringUtil.java",
+                           "name":  "StringUtil.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/internal/StringUtil.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "69",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "99"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "256"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/select/StructuralEvaluator.java",
+                           "name":  "StructuralEvaluator.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/select/StructuralEvaluator.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "38",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "70"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "218"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "10",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/Tag.java",
+                           "name":  "Tag.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/Tag.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "2",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "20",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "56"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "167"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "40",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/TagSet.java",
+                           "name":  "TagSet.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/TagSet.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "27",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "52"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "198"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/TextNode.java",
+                           "name":  "TextNode.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/TextNode.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "2",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "16"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "63"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/Token.java",
+                           "name":  "Token.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/Token.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "4",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "55",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "135"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "517"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "40",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/TokenData.java",
+                           "name":  "TokenData.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/TokenData.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "15",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "22"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "70"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/Tokeniser.java",
+                           "name":  "Tokeniser.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/Tokeniser.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "115",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "123"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "334"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/TokeniserState.java",
+                           "name":  "TokeniserState.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/TokeniserState.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "62",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "484"
+                                            },
+                                            {
+                                                "metric":  "duplicated_lines_density",
+                                                "value":  "19.6",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "1895"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "10",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/TokenQueue.java",
+                           "name":  "TokenQueue.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/TokenQueue.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "154",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "142"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "349"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/TreeBuilder.java",
+                           "name":  "TreeBuilder.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/TreeBuilder.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "47",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "75"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "268"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/UnsupportedMimeTypeException.java",
+                           "name":  "UnsupportedMimeTypeException.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/UnsupportedMimeTypeException.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "4"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "21"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/UrlBuilder.java",
+                           "name":  "UrlBuilder.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/UrlBuilder.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "26"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "91"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/UrlConnectionExecutor.java",
+                           "name":  "UrlConnectionExecutor.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/UrlConnectionExecutor.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "25",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "25"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "108"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/Validate.java",
+                           "name":  "Validate.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/Validate.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "20",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "36"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "76"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/ValidationException.java",
+                           "name":  "ValidationException.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/ValidationException.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "3",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "4"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "21"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/helper/W3CDom.java",
+                           "name":  "W3CDom.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/helper/W3CDom.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "81",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "102"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "398"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/examples/Wikipedia.java",
+                           "name":  "Wikipedia.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/examples/Wikipedia.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "3"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "19"
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/nodes/XmlDeclaration.java",
+                           "name":  "XmlDeclaration.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/nodes/XmlDeclaration.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "code_smells",
+                                                "value":  "1",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "8",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "14"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "58"
+                                            },
+                                            {
+                                                "metric":  "sqale_index",
+                                                "value":  "30",
+                                                "bestValue":  false
+                                            }
+                                        ]
+                       },
+                       {
+                           "key":  "j1-v1:src/main/java/org/jsoup/parser/XmlTreeBuilder.java",
+                           "name":  "XmlTreeBuilder.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/jsoup/parser/XmlTreeBuilder.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "41",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "55"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "223"
+                                            }
+                                        ]
+                       }
+                   ]
+}

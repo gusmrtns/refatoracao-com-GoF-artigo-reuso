@@ -1,0 +1,17 @@
+﻿Cenario: C1 (Commons IO) - versao V1 (refatorada)
+Commit: 01a9d1bd6fb3ea185b8c368081bef0bf8a2ad973 (branch c1-v1-reconstruido), sobre df1773a26b12918f08e6017c09a0a45f6b064e4a
+Origem: reconstruido de artigo/artefatos/C1/diff.patch, SHA-256 61C8BE513C7F6BAD5F6DED3910DF0EE508A4A5270C0BF9B955BE029461CC50EA
+Blob do arquivo no commit: 36ba59588 (diferente do V0, 78f5e2822)
+Hash historico do commit original do Copilot: e3dc23c34edb6bbcd1d75114ef154acbdafc930f (repositorio local apagado; nao verificavel)
+Fim de linha: patch aplicado com CRLF; commit gravado em LF pelo Git; disco em CRLF, igual ao V0
+Verificacao do diff: git diff --stat = 1 arquivo, 38 insercoes, 7 remocoes
+Verificacao do controle: NullWriter, StringBuilderWriter e TeeWriter com metricas CK identicas ao V0 (0 diferencas)
+JDK de compilacao e do scanner: Eclipse Adoptium OpenJDK 21.0.13.1 (compilacao com release 8)
+Maven: 3.9.9
+CK: commit 8a1ef916d597d33ad619d748b616bb7dbc3f0c36 (0.7.1-SNAPSHOT). Comando: java -jar ck.jar <src/main/java> false 0 false <saida>
+SonarQube: Community Build 26.12.0.136340 (instancia do container sonarqube, a mesma de J1 e D1); sonar-maven-plugin 5.9.0.7382; projeto c1-v1; -Dsonar.java.binaries=target\classes
+Tarefa de processamento do Sonar: 8b74a815-cd8f-4f06-aafc-bc605e66c570 (SUCCESS; SCM revision 01a9d1bd6)
+Arquivos no total reportado pelo Sonar: 278 (igual ao V0)
+Classes da unidade no CK: 6 (FileWriterWithEncoding, FileWriterWithEncoding$Builder, $EncodingWriterFactory, $CharsetEncodingWriterFactory, $CharsetEncoderWriterFactory, $StringEncodingWriterFactory)
+Data da consolidacao: 2026-12-06
+CK jar SHA-256: F732D8E2F180B027E7B739F68A16E9EBED032763BE22FCF0AEEC0700D30C6459 (C:\ferramentas\ck.jar)

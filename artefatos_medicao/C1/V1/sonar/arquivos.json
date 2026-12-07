@@ -1,0 +1,40 @@
+﻿{
+    "paging":  {
+                   "pageIndex":  1,
+                   "pageSize":  50,
+                   "total":  1
+               },
+    "baseComponent":  {
+                          "key":  "c1-v1",
+                          "name":  "Apache Commons IO",
+                          "description":  "The Apache Commons IO library contains utility classes, stream implementations, file filters,\nfile comparators, endian transformation classes, and much more.",
+                          "qualifier":  "TRK",
+                          "measures":  [
+
+                                       ]
+                      },
+    "components":  [
+                       {
+                           "key":  "c1-v1:src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java",
+                           "name":  "FileWriterWithEncoding.java",
+                           "qualifier":  "FIL",
+                           "path":  "src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java",
+                           "language":  "java",
+                           "measures":  [
+                                            {
+                                                "metric":  "cognitive_complexity",
+                                                "value":  "10",
+                                                "bestValue":  false
+                                            },
+                                            {
+                                                "metric":  "complexity",
+                                                "value":  "35"
+                                            },
+                                            {
+                                                "metric":  "ncloc",
+                                                "value":  "158"
+                                            }
+                                        ]
+                       }
+                   ]
+}

@@ -1,0 +1,7 @@
+﻿Cenario: J1 (jsoup) - versao V0 (linha de base)
+Commit: d90d57521d931db7bf7ee464a4c0a1a9293db088 (tag baseline-artigo no clone de medicao)
+JDK: Eclipse Adoptium 21.0.13.1 (compilacao com release 8, overlay Java 11)
+CK: commit 8a1ef916d597d33ad619d748b616bb7dbc3f0c36 (0.7.1-SNAPSHOT). Comando: java -jar ck.jar <src/main/java> false 0 false <saida>
+SonarQube: Community Build 26.12.0.136340; sonar-maven-plugin 5.9.0.7382; projeto j1-v0
+Clone: D:\estudos\2026.2\trabalho_final_reuso\medicao\jsoup (core.autocrlf=false)
+Data da consolidacao: 2026-12-06 06:30

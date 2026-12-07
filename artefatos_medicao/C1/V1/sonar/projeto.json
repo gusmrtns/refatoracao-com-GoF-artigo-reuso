@@ -1,0 +1,38 @@
+﻿{
+    "component":  {
+                      "key":  "c1-v1",
+                      "name":  "Apache Commons IO",
+                      "description":  "The Apache Commons IO library contains utility classes, stream implementations, file filters,\nfile comparators, endian transformation classes, and much more.",
+                      "qualifier":  "TRK",
+                      "measures":  [
+                                       {
+                                           "metric":  "complexity",
+                                           "value":  "5236"
+                                       },
+                                       {
+                                           "metric":  "code_smells",
+                                           "value":  "63",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "duplicated_lines_density",
+                                           "value":  "0.6",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "cognitive_complexity",
+                                           "value":  "2604",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "ncloc",
+                                           "value":  "22051"
+                                       },
+                                       {
+                                           "metric":  "sqale_index",
+                                           "value":  "610",
+                                           "bestValue":  false
+                                       }
+                                   ]
+                  }
+}

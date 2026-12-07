@@ -1,0 +1,38 @@
+﻿{
+    "component":  {
+                      "key":  "d1-v0",
+                      "name":  "D1 V0 joda-time",
+                      "description":  "Date and time library to replace JDK date handling",
+                      "qualifier":  "TRK",
+                      "measures":  [
+                                       {
+                                           "metric":  "complexity",
+                                           "value":  "7308"
+                                       },
+                                       {
+                                           "metric":  "code_smells",
+                                           "value":  "22",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "duplicated_lines_density",
+                                           "value":  "4.7",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "cognitive_complexity",
+                                           "value":  "4548",
+                                           "bestValue":  false
+                                       },
+                                       {
+                                           "metric":  "ncloc",
+                                           "value":  "31415"
+                                       },
+                                       {
+                                           "metric":  "sqale_index",
+                                           "value":  "235",
+                                           "bestValue":  false
+                                       }
+                                   ]
+                  }
+}

@@ -1,0 +1,9 @@
+﻿Cenario: D1 (Joda-Time) - versao V0 (linha de base)
+Commit: d451f7cf7b56628d8e390c649ecc865235701727 (Release v2.15.1; tag baseline-artigo no clone de medicao)
+JDK de compilacao: Eclipse Adoptium OpenJDK 1.8.0_512 (build com source/target 1.5 do projeto)
+JDK do CK e do scanner: Eclipse Adoptium OpenJDK 21.0.13.1
+CK: commit 8a1ef916d597d33ad619d748b616bb7dbc3f0c36 (0.7.1-SNAPSHOT). Comando: java -jar ck.jar <src/main/java> false 0 false <saida>
+SonarQube: Community Build 26.12.0.136340; sonar-maven-plugin 5.9.0.7382; projeto d1-v0; -Dsonar.java.binaries=target/classes
+Clone: D:\estudos\2026.2\trabalho_final_reuso\medicao\joda-time (core.autocrlf=false)
+Patch de referencia: nao aplicado no V0
+Data da consolidacao: 2026-12-06 12:10

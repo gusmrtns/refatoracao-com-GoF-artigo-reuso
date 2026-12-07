@@ -1,0 +1,14 @@
+﻿Cenario: C1 (Commons IO) - versao V0 (linha de base)
+Commit: df1773a26b12918f08e6017c09a0a45f6b064e4a (tag baseline-artigo no clone de medicao)
+Arquivo medido: src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java (blob 78f5e2822)
+Clone: D:\estudos\2026.2\trabalho_final_reuso\medicao\commons-io (origin: https://github.com/apache/commons-io), core.autocrlf=false
+Fim de linha no disco: CRLF (mesmo estado do V1)
+JDK de compilacao e do scanner: Eclipse Adoptium OpenJDK 21.0.13.1 (compilacao com release 8)
+Maven: 3.9.9
+CK: commit 8a1ef916d597d33ad619d748b616bb7dbc3f0c36 (0.7.1-SNAPSHOT). Comando: java -jar ck.jar <src/main/java> false 0 false <saida>
+SonarQube: Community Build 26.12.0.136340 (instancia do container sonarqube, a mesma de J1 e D1); sonar-maven-plugin 5.9.0.7382; projeto c1-v0; -Dsonar.java.binaries=target\classes
+Tarefa de processamento do Sonar: 73554186-189c-4224-9b16-13cd74c11453 (SUCCESS)
+Arquivos no total reportado pelo Sonar: 278
+Classes da unidade no CK: 2 (FileWriterWithEncoding e FileWriterWithEncoding$Builder)
+Data da consolidacao: 2026-12-06
+CK jar SHA-256: F732D8E2F180B027E7B739F68A16E9EBED032763BE22FCF0AEEC0700D30C6459 (C:\ferramentas\ck.jar)

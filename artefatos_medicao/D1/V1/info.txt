@@ -1,0 +1,10 @@
+﻿Cenario: D1 (Joda-Time) - versao V1 (refatorada)
+Commit: 33a42bc6176d09cdcfa0482c7be70770254d85a2 (branch d1-v1-reconstruido), sobre d451f7cf7b56628d8e390c649ecc865235701727
+Origem: reconstruido de artefatos/D1/diff.patch (SHA-256 0DDBA9B4DF5AC07F1B3501CE815001EF87BDAF8352BBBCE4602EF43BAC35687D)
+Verificacao: PeriodFormatterBuilder.java reconstruido identico ao da pasta original do Copilot exceto fim de linha (CRLF x LF); comparacao ignorando CRLF = True (SHA-256 reconstruido FCDD6ECA00404AC749F96E00A165791297B5ECB223A73ED099F50CE974B26BB8; original 71B13DF83ADDEE06177EE13AE38803BAA4EF2332C1D9687321C489F062204DCC)
+Hash historico do commit original do Copilot (repositorio local apagado): 6d965765a4677fae2f089fa006215283c4401afb (nao verificavel)
+JDK de compilacao: Eclipse Adoptium OpenJDK 1.8.0_512; JDK do CK e do scanner: 21.0.13.1
+CK: commit 8a1ef916d597d33ad619d748b616bb7dbc3f0c36 (mesmo comando do V0)
+SonarQube: Community Build 26.12.0.136340; sonar-maven-plugin 5.9.0.7382; projeto d1-v1
+Codigo gerado com GitHub Copilot e revisado pelos autores. Testes existentes: 4236 passam antes e depois; 85 nos testes focados (relatorio do Copilot).
+Data da consolidacao: 2026-12-06 12:10
